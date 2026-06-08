@@ -50,7 +50,7 @@ module apb_master #(
     output reg [31:0]   pwadd,
     output reg [31:0]   pwdata,
     output              penable,
-    output reg          psel,
+    output reg [3:0]    psel,
     output reg          pwrite,
     input      [3:0]    pslverror_in
 );
